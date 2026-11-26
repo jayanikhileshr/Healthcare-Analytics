@@ -1,0 +1,6 @@
+{
+  "name": "Healthcare Analytics Decision Brief",
+  "description": "Executive clinical analytics briefing synthesizing de-identified synthetic patient, pharmacy, and safety data with privacy governance controls, interactive cross-domain charts, 3-minute briefing mode, and PDF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
